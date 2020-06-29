@@ -1,0 +1,2 @@
+Usage:
+Enter one or more GUIDs into the program's upper textbox and click search. Any files associated with that GUID should appear in the lower textbox after the program has searched the keys contained by the Microsoft Windows registry's HKEY_CLASSES_ROOT\CLSID key.
